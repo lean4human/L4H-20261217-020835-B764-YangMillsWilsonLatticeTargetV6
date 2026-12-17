@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020835-B764-YangMillsWilsonLatticeTargetV6",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a870638b20901e2aae5d00023420a3811d1a3e40622c20520a684565427eece5",
+      "source": {
+        "revision": "84f49b1a38826d737b95182add933904cfb00b04",
+        "path": "README.md",
+        "sha256": "87950bed1cadf42674cc4f4fa4aee45bfadc5f1a02fe9ff5b48bfef827c4c86b",
+        "authors": [
+          "javadnoorb and contributors"
+        ],
+        "locator": "Pinned Target v6, YangMillsTarget/Statement.lean, lines 585–596, MillenniumYangMills and IsYangMills. MassGap is at lines 377–379.",
+        "prior_credit": "javadnoorb directed and approved the Target v6 definition. Claude Code agents drafted the statement and Lean. The OpenAI Yang–Mills submission supplied antecedents for the Wightman, Wilson lattice and analytic continuation definitions, as recorded in NOTICE. Arthur Jaffe and Edward Witten posed the separate Clay problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every closed subgroup $G$ of a finite-dimensional unitary matrix group with connected underlying space and nonabelian simple real Lie algebra, does there exist a four-dimensional quantum field theory satisfying all the conditions of YangMillsTarget v6? Its Wightman theory and Schwinger functions must satisfy A, B and C below and its joint energy–momentum projection $E$ must satisfy\n$$\n\\exists m\\in\\mathbb R,\\quad m>0\\quad\\text{and}\\quad E\\bigl(\\{q:q\\ne 0,\\ q_0^2-\\|\\mathbf q\\|^2<m^2\\}\\bigr)=0.\n$$\nHere $q_0$ is the energy and $\\mathbf q$ is the spatial momentum. This condition excludes nonzero lightlike momentum and gives a positive threshold. The source specifies this projection condition without an explicit finite-supremum clause.\n\nThis question concerns the exact Wilson-lattice Target v6 of javadnoorb and contributors. Jaffe and Witten's Clay problem has a separate scope. It asks for a finite spectral-gap supremum, the correspondence with gauge-invariant differential polynomials in the curvature, and the prescribed short-distance agreement, including an operator product expansion.",
+          "title": "Yang–Mills existence and mass gap via the Wilson lattice (Target v6)",
+          "value": "Freeze the exact Wilson-lattice proposition so the two iterated limits, the field completeness condition and the joint spectral projection can be checked against one public statement."
+        },
+        "zh": {
+          "statement": "对每个有限维酉矩阵群的闭子群 $G$，若其底空间连通且实李代数非阿贝尔且单，是否存在满足 YangMillsTarget v6 全部条件的四维量子场论？该理论的 Wightman 理论和 Schwinger 函数须满足下列 A、B、C，其联合能量与动量的投影值测度 $E$ 须满足\n$$\n\\exists m\\in\\mathbb R,\\quad m>0\\quad\\text{且}\\quad E\\bigl(\\{q:q\\ne 0,\\ q_0^2-\\|\\mathbf q\\|^2<m^2\\}\\bigr)=0.\n$$\n其中 $q_0$ 是能量，$\\mathbf q$ 是空间动量。该条件排除非零光状动量，并给出一个正阈值。源码采用这一投影条件，未显式要求阈值的上确界有限。\n\n本题采用 javadnoorb 与贡献者给出的 Wilson 格点 Target v6 的精确定义。Jaffe 与 Witten 的 Clay 原题另有其范围，其中要求谱隙上确界有限、与规范不变曲率微分多项式的对应，以及包含算符乘积展开在内的规定短距预测匹配。",
+          "title": "Wilson 格点杨–米尔斯理论的存在性与质量间隙（Target v6）",
+          "value": "固定 Wilson 格点路线的精确命题，使两个迭代极限次序、场完备性条件及联合谱投影都能逐项对照同一处公开声明。"
+        }
+      }
+    }
+  }
 }
